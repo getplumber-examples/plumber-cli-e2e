@@ -1,0 +1,13 @@
+# ISSUE-412: a Docker-in-Docker service.
+name: ci
+on: push
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    services:
+      docker:
+        image: docker:27-dind
+    steps:
+      - run: echo build
