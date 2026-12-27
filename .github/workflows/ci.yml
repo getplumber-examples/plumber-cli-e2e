@@ -1,0 +1,10 @@
+# ISSUE-707: the action has no such commit.
+name: ci
+on: push
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: getplumber-examples/plumber-cli-e2e@1111111111111111111111111111111111111111
