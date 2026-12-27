@@ -1,0 +1,14 @@
+# ISSUE-512: the runner depends on an input.
+name: ci
+on:
+  workflow_dispatch:
+    inputs:
+      runner:
+        required: true
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ${{ inputs.runner }}
+    steps:
+      - run: echo build
