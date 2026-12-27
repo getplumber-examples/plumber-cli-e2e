@@ -1,4 +1,4 @@
-# ISSUE-713: the configuration of the row trusts neither the organization nor the action.
+# ISSUE-713: the configuration of the row authorizes no source.
 name: ci
 on: push
 permissions:
@@ -7,4 +7,6 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: getplumber-examples/plumber-cli-e2e@85344f3db05d7d5abeb0d3ff7f6d040de447b1f7
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
