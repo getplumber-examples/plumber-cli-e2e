@@ -1,0 +1,10 @@
+# ISSUE-713: the configuration of the row trusts neither the organization nor the action.
+name: ci
+on: push
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: getplumber-examples/plumber-cli-e2e@85344f3db05d7d5abeb0d3ff7f6d040de447b1f7
