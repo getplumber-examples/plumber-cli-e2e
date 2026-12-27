@@ -1,0 +1,12 @@
+# ISSUE-510: the workflow runs on tags, and no ruleset protects them.
+name: ci
+on:
+  push:
+    tags: ["v*"]
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo build
