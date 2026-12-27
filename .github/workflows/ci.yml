@@ -1,0 +1,11 @@
+# ISSUE-511: the job asks for a GitHub-hosted runner, and the configuration of the row only
+# authorizes self-hosted ones.
+name: ci
+on: push
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo build
