@@ -1,0 +1,8 @@
+# The issue-402 branch uses this action. This name is a branch and a tag: keep both.
+name: echo
+description: E2E fixture, an action with nothing to report
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      run: echo build
