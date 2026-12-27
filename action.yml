@@ -1,0 +1,9 @@
+# A clean action that the issue-<number> branches use, so that they read no other
+# repository. Keep this commit: they pin it.
+name: echo
+description: E2E fixture, an action with nothing to report
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      run: echo build
