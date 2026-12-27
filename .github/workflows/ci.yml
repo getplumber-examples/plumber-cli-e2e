@@ -1,0 +1,10 @@
+# ISSUE-703: this version of the action has a security advisory, GHSA-cxww-7g56-2vh6.
+name: ci
+on: push
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@eaceaf801fd36c7dee90939fad912460b18a1ffe # v4.1.2
