@@ -1,0 +1,10 @@
+# ISSUE-701: the action is on a branch, which can move.
+name: ci
+on: push
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: getplumber-examples/plumber-cli-e2e@action
