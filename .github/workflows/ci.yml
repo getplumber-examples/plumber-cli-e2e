@@ -1,0 +1,17 @@
+# ISSUE-413: the Docker-in-Docker service runs without TLS. It raises ISSUE-412 too.
+name: ci
+on: push
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    services:
+      docker:
+        image: docker:27-dind
+        env:
+          DOCKER_TLS_CERTDIR: ""
+    env:
+      DOCKER_HOST: tcp://docker:2375
+    steps:
+      - run: echo build
