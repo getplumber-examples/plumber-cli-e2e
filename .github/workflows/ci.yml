@@ -1,0 +1,10 @@
+# ISSUE-716: the repository of the action doesn't exist, so its source can't be read.
+name: ci
+on: push
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: getplumber-examples/no-such-action@2222222222222222222222222222222222222222
