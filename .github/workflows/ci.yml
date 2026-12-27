@@ -1,0 +1,11 @@
+# ISSUE-705: the comment of anyone starts the job, and it can write the cache.
+name: ci
+on: issue_comment
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    cache-mode: write
+    steps:
+      - run: echo build
